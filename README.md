@@ -2,7 +2,7 @@
 
 > AI Legal Case Workflow
 
-当前版本：**v2.6.0** · 许可证：[CC BY-NC 4.0](https://github.com/jackcheng459/ai-legal-case-workflow/blob/main/LICENSE)
+当前版本：**v2.6.0** · 许可证：[MITNC-1.0](https://github.com/jackcheng459/ai-legal-case-workflow/blob/main/LICENSE)
 
 ## 关于作者与合作
 
@@ -181,7 +181,7 @@ ai-legal-case-workflow/
 - `references/appeal-case-examples.md`：全虚构二审示例与 T1–T20 静态场景验收。
 - `references/tooling-and-fallbacks.md`：外部工具适配、安全重试和异常回退规则。
 - `references/usage-and-faq.md`：触发示例、反模式和常见问题。
-- `LICENSE` 与 `NOTICE.md`：CC BY-NC 4.0 完整文本、版权范围和商业授权说明。
+- `LICENSE` 与 `NOTICE.md`：MITNC-1.0 完整文本、版权范围和第三方材料说明。
 
 ## 安装
 
@@ -208,7 +208,7 @@ git clone https://github.com/jackcheng459/ai-legal-case-workflow.git
 
 ### SkillHub 专用包
 
-SkillHub 专用包有意保留 `README.md`、数据安全说明和贡献指南，方便下载后查看项目定位、核心能力与作者信息。因平台不接受公众号和个人微信二维码文件，专用包不包含 `assets/`，其中的 README 以公众号名称、微信号和社交平台文字链接替代二维码区域。GitHub README 与完整版本包继续保留二维码。根据平台文件要求，SkillHub 专用包也不附带 `LICENSE` 和 `NOTICE.md`；完整许可文本和版权边界以 GitHub 仓库的在线文件为准。
+SkillHub 专用包有意保留 `README.md`、数据安全说明和贡献指南，方便下载后查看项目定位、核心能力与作者信息。因平台不接受公众号和个人微信二维码文件，专用包不包含 `assets/`，其中的 README 以公众号名称、微信号和社交平台文字链接替代二维码区域。GitHub README 与完整版本包继续保留二维码。此前发布的 SkillHub 专用包未附带 `LICENSE` 和 `NOTICE.md`，仍适用发布时的授权。分发采用 MITNC-1.0 的新版本须保留许可要求的声明。
 
 ## 快速使用
 
@@ -323,6 +323,6 @@ output_formats: ["md"]
 
 ## 许可证
 
-除另有注明外，本仓库采用 [Creative Commons Attribution-NonCommercial 4.0 International](https://github.com/jackcheng459/ai-legal-case-workflow/blob/main/LICENSE) 许可：允许在署名、标注修改并保持非商业用途的前提下复制、分享和改编。
+本仓库中程建都有权许可的原创部分自本次许可变更起采用 [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/jackcheng459/ai-legal-case-workflow/blob/main/LICENSE)。第三方材料保留原有许可和署名，已授出的旧版许可不受影响。 未被排除的使用者可以依照许可条款进行商业使用，再分发时须保留第 2 条排除条款。
 
-CC BY-NC 4.0 不允许以商业利益或金钱报酬为主要目的使用。商业培训、付费产品集成及其他商业用途需要另行取得书面授权。姓名、肖像、二维码、账号标识、律所名称和第三方材料的边界见 GitHub 仓库的 [NOTICE.md](https://github.com/jackcheng459/ai-legal-case-workflow/blob/main/NOTICE.md)。
+姓名、肖像、二维码、账号标识、律所名称和第三方材料的边界见 GitHub 仓库的 [NOTICE.md](https://github.com/jackcheng459/ai-legal-case-workflow/blob/main/NOTICE.md)。
